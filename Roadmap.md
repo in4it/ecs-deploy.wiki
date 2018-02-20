@@ -7,7 +7,7 @@
 ## Kubernetes support
 * Kubernetes will be added next to AWS ECS
   * Deploy based on JSON
-  * Parameter store support
+  * Parameter store support (using kube2iam / kiam)
   * Task support
   * autoscaling (pod autoscaling + node autoscaling)
 
